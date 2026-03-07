@@ -26,14 +26,6 @@ Unsender for Instagram is a Chrome extension that scrolls through your entire ch
 
 ## 🚀 Installation
 
-### From Chrome Web Store
-
-1. Visit the [Unsender for Instagram]() page on the Chrome Web Store (link coming soon).
-2. Click **Add to Chrome**.
-3. Confirm the installation.
-
-### Manual Installation (Developer Mode)
-
 1. Download or clone this repository.
 2. Open Chrome and go to `chrome://extensions`.
 3. Enable **Developer mode** (toggle in the top-right corner).
